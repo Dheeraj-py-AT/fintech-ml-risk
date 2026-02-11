@@ -1,0 +1,15 @@
+# Core ML libraries
+numpy==2.4.2
+pandas==3.0.0
+scikit-learn==1.7.0
+xgboost==2.0.3
+
+# Explainability
+shap==0.48.0
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Scientific / Monitoring
+scipy==1.11.4

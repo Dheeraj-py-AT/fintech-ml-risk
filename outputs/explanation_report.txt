@@ -1,0 +1,33 @@
+======================================================================
+CREDIT DECISION EXPLANATION REPORT
+======================================================================
+
+
+Customer #1:
+----------------------------------------------------------------------
+Decision: REJECTED | Actual Risk: Good
+
+Key Factors:
+  1. savings_status (4.00) had positive impact
+  2. duration (36.00) had negative impact
+  3. other_payment_plans (0.00) had negative impact
+
+
+Customer #8:
+----------------------------------------------------------------------
+Decision: REJECTED | Actual Risk: Bad
+
+Key Factors:
+  1. checking_status (0.00) had negative impact
+  2. credit_history (0.00) had negative impact
+  3. credit_amount (3114.00) had positive impact
+
+
+Customer #13:
+----------------------------------------------------------------------
+Decision: REJECTED | Actual Risk: Bad
+
+Key Factors:
+  1. duration (45.00) had negative impact
+  2. checking_status (0.00) had negative impact
+  3. property_magnitude (3.00) had negative impact
